@@ -1,0 +1,33 @@
+{
+  "name": "Matek H7A3-SLIM (custom)",
+  "vendor": "Matek Systems",
+  "url": "https://github.com/ArduPilot/ardupilot/tree/master/libraries/AP_HAL_ChibiOS/hwdef/MatekH7A3",
+  "platform": "ststm32",
+  "frameworks": ["stm32cube"],
+  "board": "matek_h7a3_slim",
+
+  "build": {
+    "mcu": "STM32H7A3xx",  
+    "product_line": "STM32H7A3xx",
+    "cpu": "cortex-m7",
+    "f_cpu": "280000000L",
+    "variant": "stm32h7a3xx",
+    "extra_flags": [
+      "-DSTM32H7A3xx",
+      "-DUSE_HAL_DRIVER"
+    ]
+  },
+
+  "upload": {
+    "protocol": "dfu",
+    "maximum_size": 2064384,
+    "maximum_ram_size": 1409024,
+    "offset_address": "0x08008000",
+    "require_upload_port": false
+  },
+
+  "debug": {
+    "svd_path": "STM32H7A3.svd"
+  }
+}
+
